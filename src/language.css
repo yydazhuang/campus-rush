@@ -1,0 +1,79 @@
+#langToggle{font-size:13px;line-height:1;font-weight:900;min-width:41px;justify-content:center;padding:0 11px;color:#ffe1a2}
+.languageChoices{display:grid;gap:10px}
+.languageChoices .row{min-height:56px}
+html:lang(en) body,html:lang(en) button,html:lang(en) input,html:lang(en) textarea,html:lang(en) select{font-family:"Segoe UI",Arial,sans-serif}
+html:lang(en) .brand>div{letter-spacing:-1.8px;text-transform:uppercase;font:1000 34px/.99 "Arial Black","Segoe UI",sans-serif}
+html:lang(en) .brand>div span+span{margin-left:5px}
+html:lang(en) .brand small{margin-top:3px;letter-spacing:3px}
+html:lang(en) #mission{width:288px;min-width:0;max-width:34vw;gap:6px}
+html:lang(en) #mission b{overflow-wrap:anywhere;font-size:16px;line-height:1.15;letter-spacing:0}
+html:lang(en) #mission p{line-height:1.35}
+html:lang(en) #mission span{white-space:nowrap}
+html:lang(en) .detailActions button,html:lang(en) .placeButtons button{white-space:nowrap}
+html:lang(en) .leftTop{gap:16px}
+html:lang(en) .panelTop h2{line-height:1.18;overflow-wrap:anywhere}
+html:lang(en) .panelTop small,html:lang(en) .panelTop h2,html:lang(en) #area{letter-spacing:0}
+html:lang(en) :is(.row,.step,.place,.instruction,.report,.socAction,.socRow,.socName,.socStrip button,.teamInvite,.crewMember,.circleEvent){line-height:1.35;white-space:normal;overflow-wrap:break-word}
+html:lang(en) :is(.row,.socRow,.crewMember)>span{min-width:0}
+html:lang(en) .row small{max-width:50%;text-align:right;flex-shrink:1}
+html:lang(en) :is(.row,.socAction,.socRow,.socName){font-size:14px}
+html:lang(en) .socTabs .socAction{padding:8px 2px;font-size:12px;white-space:nowrap}
+html:lang(en) :is(.socModes,.socStrip){flex-wrap:wrap}
+html:lang(en) .socModes .socAction{font-size:12px;padding:7px 3px}
+html:lang(en) .socStrip button{padding:9px 5px;font-size:13px}
+html:lang(en) .panelTop .x{flex-shrink:0}
+html:lang(en) :is(.circlePerson b,.circlePerson span,.circlePerson small){font-size:11px}
+html:lang(en) #crewHud small,html:lang(en) #moment small{max-width:180px}
+html:lang(en) :is(.br-portrait,.sa-avatar,button svg){flex-shrink:0}
+html:lang(en) .teamSlots b{font-size:11px}
+html:lang(en) #interact{max-width:55vw;white-space:normal;text-align:center}
+html:lang(en) .socRow em{white-space:normal;max-width:25%;overflow-wrap:break-word}
+html:lang(en) :is(.sa-node,.sa-about,.socName,.socRow)>b{letter-spacing:0}
+html:lang(en) :is(#socText,#socSearch,#socLinkSearch){font-family:"Segoe UI",Arial,sans-serif}
+html:lang(en) #sideFilter button{padding:7px 6px;font-size:12px}
+html:lang(en) .socScene :is(.socLabel,.socAction){font-size:13px}
+html:lang(en) #location{max-width:29vw}
+html:lang(en) #area{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:1150px),(max-height:760px){
+ html:lang(en) .brand>div{font-size:29px}
+ html:lang(en) .leftTop{gap:12px}
+ html:lang(en) #mission{width:248px}
+}
+@media(max-width:920px),(max-height:620px){
+ #langToggle{font-size:11px;min-width:30px;padding:0 8px}
+ html:lang(en) .leftTop{gap:10px}
+ html:lang(en) .brand>div{font-size:21px;letter-spacing:-1px}
+ html:lang(en) #mission{max-width:42vw}
+ html:lang(en) #mission b{font-size:12px}
+ html:lang(en) .brand small{font-size:7px;letter-spacing:1.5px}
+ html:lang(en) :is(.detailActions button,.placeButtons button){padding:6px 8px;font-size:11px;gap:3px}
+ html:lang(en) .socTabs .socAction{font-size:11px}
+ html:lang(en) .socStrip button{font-size:12px}
+ html:lang(en) #companyBar #incomingCard{max-width:22vw}
+}
+@media(max-width:560px){
+ html:lang(en) #mission{width:44vw;max-width:44vw;padding:8px;gap:4px}
+ html:lang(en) #mission p{font-size:11px}
+ html:lang(en) #mission span{font-size:10px}
+ html:lang(en) .socTabs .socAction{font-size:10px}
+ html:lang(en) .brand>div{font-size:clamp(12px,3.85vw,18px);letter-spacing:-.65px}
+ html:lang(en) .brand>div span{-webkit-text-stroke:3px #0b1628}
+ html:lang(en) #companyBar #incomingCard{max-width:35vw}
+ html:lang(en) #companyBar :is(#crewHud,#moment){max-width:40vw}
+ html:lang(en) #companyBar :is(#crewHud,#moment) small{max-width:29vw}
+ html:lang(en) .teamSlots b{font-size:10px}
+ html:lang(en) #interact{max-width:64vw;font-size:12px}
+ html:lang(en) :is(.detailActions button,.placeButtons button){font-size:10.5px;padding:5px 6px}
+ html:lang(en) .moneyline{gap:4px}
+ html:lang(en) .moneyline>button:not(.pause){padding:0 7px;gap:4px}
+ html:lang(en) .moneyline b{font-size:12px}
+ html:lang(en) .brand small{letter-spacing:1px}
+ html:lang(en) #bars{gap:6px}
+ html:lang(en) .brand{max-width:33vw}
+ html:lang(en) #langToggle{min-width:27px;font-size:10px;padding:0 6px}
+ html:lang(en) #location{max-width:43vw}
+}
+@media(max-width:365px){
+ html:lang(en) .moneyline #day,html:lang(en) #weather{display:none}
+ html:lang(en) .meter em{display:none}
+}

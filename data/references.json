@@ -1,0 +1,267 @@
+[
+  {
+    "school": "清华大学",
+    "map": "https://math.tsinghua.edu.cn/__local/5/62/34/155C76F662EFE56A8CFE85247D6_142EDCC6_2A0785.pdf#page=12",
+    "course": "https://www.arch.tsinghua.edu.cn/column/jx"
+  },
+  {
+    "school": "华南理工大学",
+    "map": "https://www2.scut.edu.cn/scutnxq/8550/list.htm",
+    "course": "https://www2.scut.edu.cn/qgkxygc/7322/list.htm"
+  },
+  {
+    "school": "同济大学",
+    "map": "https://www.tongji.edu.cn/info/1217/21231.htm",
+    "course": "https://civileng.tongji.edu.cn/18094/list.htm"
+  },
+  {
+    "school": "天津大学",
+    "map": "https://tju.edu.cn/tdgk/tdxq/dzdt.htm",
+    "course": "https://scet.tju.edu.cn/xygk/xyjj.htm"
+  },
+  {
+    "school": "北京师范大学",
+    "map": "https://www.bnu.edu.cn/map/",
+    "course": "https://fe.bnu.edu.cn/xbgk/zzjg/"
+  },
+  {
+    "school": "香港大学",
+    "map": "https://www.estates.hku.hk/download_file/view_inline/2072#page=1",
+    "course": "https://www.arch.hku.hk/programmes_/conservation/"
+  },
+  {
+    "school": "中国人民大学",
+    "map": "https://xsc.ruc.edu.cn/__local/A/13/16/F0652B24B0A33A06991ED2FBB46_56532A58_17685E.pdf?e=.pdf#page=31",
+    "course": "https://econ.ruc.edu.cn/jxgl/xsxyjs/zsxb/78034bbab7084ec28daa62aadb5f6e57.htm"
+  },
+  {
+    "school": "浙江大学",
+    "map": "https://map.zju.edu.cn/",
+    "course": "https://zdzsc.zju.edu.cn/_s1200/2023/0623/c87513a2775225/page.psp"
+  },
+  {
+    "school": "东北大学",
+    "map": "https://neu.edu.cn/xydy.htm",
+    "course": "https://www.ise.neu.edu.cn/2023/0315/c223a227059/pagem.htm"
+  },
+  {
+    "school": "北京大学",
+    "map": "https://math.pku.edu.cn/docs/2026-03/20260310093250361146.pdf#page=7",
+    "course": "https://bkzs.pku.edu.cn/xkzy/xy/lxb/sxkxxy/sxkxxyzszy/index.htm"
+  },
+  {
+    "school": "南开大学",
+    "map": "https://hq.nankai.edu.cn/2021/0930/c25574a399672/pagem.htm",
+    "course": "https://chem.nankai.edu.cn/24055/list.psp"
+  },
+  {
+    "school": "香港中文大学",
+    "map": "https://www.cuhk.edu.hk/tc/campus/campus-map/",
+    "course": "https://www.chi.cuhk.edu.hk/sc/"
+  },
+  {
+    "school": "昆山杜克大学",
+    "map": "https://dnas.dukekunshan.edu.cn/wp-content/uploads/2024/05/DKU-campus-map-PDF.pdf#page=1",
+    "course": "https://admissions.dukekunshan.edu.cn/major-new-cn/"
+  },
+  {
+    "school": "华东师范大学",
+    "map": "https://www.psymap.ecnu.edu.cn/_upload/article/files/f2/37/c046f1ac415783ce62b2c1d2819c/466c0c7f-7511-4fd7-b517-19ead9e113ba.pdf#page=171",
+    "course": "https://ed.ecnu.edu.cn/45907/list.htm"
+  },
+  {
+    "school": "厦门大学",
+    "map": "https://admissions.xmu.edu.cn/cn/Help/xydt.htm",
+    "course": "https://coe.xmu.edu.cn/info/2651/93470.htm"
+  },
+  {
+    "school": "武汉大学",
+    "map": "https://www.china-admissions.com/wp-content/uploads/2021/01/campus-map.pdf#page=1",
+    "course": "https://www.sgg.whu.edu.cn/xygk/xyjj.htm"
+  },
+  {
+    "school": "湖南大学",
+    "map": "https://gwh.hnu.edu.cn/info/1164/1194.htm",
+    "course": "https://ce.hnu.edu.cn/xygk/xyjj.htm"
+  },
+  {
+    "school": "南京大学",
+    "map": "https://math.nju.edu.cn/DFS/file/2026/01/14/20260114150858363gxd3qz.pdf#page=3",
+    "course": "https://astronomy.nju.edu.cn/xygk/index.html"
+  },
+  {
+    "school": "东南大学",
+    "map": "https://meng.tsinghua.edu.cn/docs/20170807150027350273.pdf#page=3",
+    "course": "https://arch.seu.edu.cn/16734/list.htm"
+  },
+  {
+    "school": "电子科技大学",
+    "map": "https://www.gla.uestc.edu.cn/__local/7/E7/39/B87356E6A6DDBB229F9151A964F_3CF4AC39_B4C02.pdf?e=.pdf#page=5",
+    "course": "https://zs.uestc.edu.cn/wap/score/intro.html"
+  },
+  {
+    "school": "云南大学",
+    "map": "https://www.mba.ynu.edu.cn/article/show/200.html",
+    "course": "https://course.ynu.edu.cn/learn/course/preview/spoc/63b7e612c8094c5ca1a25f4e96418d95"
+  },
+  {
+    "school": "山东大学",
+    "map": "https://www.dbxb.sdu.edu.cn/info/1025/1058.htm",
+    "course": "https://www.history.sdu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbnewsid=1791&wbtreeid=1013"
+  },
+  {
+    "school": "苏州大学",
+    "map": "https://welcome.suda.edu.cn/40/94/c31813a540820/page.htm",
+    "course": "https://textile.suda.edu.cn/6530/list.htm"
+  },
+  {
+    "school": "中央民族大学",
+    "map": "https://www.muc.edu.cn/xxgk1/xydt.htm",
+    "course": "https://msy.muc.edu.cn/gk/xyjj.htm"
+  },
+  {
+    "school": "香港中文大学（深圳）",
+    "map": "https://harmonia.cuhk.edu.cn/sites/harmonia.prod.dpsite02.cuhk.edu.cn/files/2023-08/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%89%E7%A5%A5%E6%B3%A2%E4%B9%A6%E9%99%A2%E5%85%A5%E4%BD%8F%E6%89%8B%E5%86%8C-0815_0.pdf#page=42",
+    "course": "https://admissions.cuhk.edu.cn/page/1002"
+  },
+  {
+    "school": "中山大学",
+    "map": "https://cse.sysu.edu.cn/node/1343",
+    "course": "https://bus.sysu.edu.cn/about/Introduction"
+  },
+  {
+    "school": "重庆大学",
+    "map": "https://www.cfl.cqu.edu.cn/__local/5/84/99/88E3C66D4A9BA623245ABE69770_672470C5_96E14.pdf#page=10",
+    "course": "https://faculty.cqu.edu.cn/xklb.jsp?id=5019&lang=zh_CN&st=1&urltype=tsites.DisciplineTeacherList&wbtreeid=1003"
+  },
+  {
+    "school": "中国海洋大学",
+    "map": "https://valser.org/2014/word/VALSE2014%E4%BC%9A%E8%AE%AE%E6%8C%87%E5%8D%97_%E8%AF%A6%E7%BB%86%E7%89%88.pdf#page=29",
+    "course": "https://bkzs.ouc.edu.cn/_upload/article/files/2e/85/722c1c4344188c8d35a4511e56de/6ddbbbc3-dfc8-4fe7-84d5-961e22cd0b9b.pdf#page=1"
+  },
+  {
+    "school": "四川大学",
+    "map": "https://global.scu.edu.cn/oso/article/index/1093?lang=zh",
+    "course": "https://global.scu.edu.cn/oso/article/index/1057?lang=zh"
+  },
+  {
+    "school": "大连理工大学",
+    "map": "https://www.dlut.edu.cn/xbxy/dllszxq.htm",
+    "course": "https://lihang.dlut.edu.cn/__local/B/28/59/7615B69D74E86A76905B478D8D0_1524164F_6475E.pdf#page=1"
+  },
+  {
+    "school": "兰州大学",
+    "map": "https://www.sohu.com/a/337997273_407284",
+    "course": "https://caoye.lzu.edu.cn/caoyenew/upload/files/20250617/31eac4f9c52d4681a98d3f5187e0b05c.pdf#page=5"
+  },
+  {
+    "school": "上海交通大学",
+    "map": "https://isc.sjtu.edu.cn/ueditor/net/upload/2019-06-25/60c7685e-cfc3-4a3c-896c-f41b38c8da5e.pdf#page=26",
+    "course": "https://oce.sjtu.edu.cn/zy_js/6219.html"
+  },
+  {
+    "school": "南方科技大学",
+    "map": "https://gao.sustech.edu.cn/uploads/202402/23102308_96430.pdf#page=23",
+    "course": "https://science.sustech.edu.cn/portal/page/index/id/125"
+  },
+  {
+    "school": "上海科技大学",
+    "map": "https://it.shanghaitech.edu.cn/_upload/article/files/01/94/1fb573cf4499bcded09df1ccde43/ea1587f8-4199-41f2-a9f7-1d3ed7778ecc.pdf#page=1",
+    "course": "https://spst.shanghaitech.edu.cn/ataglance/list.htm"
+  },
+  {
+    "school": "香港科技大学",
+    "map": "https://career.hkust.edu.hk/web/public/documents/CampusMap_HKUST.pdf#page=1",
+    "course": "https://join.hkust.edu.hk/zh-hans/our-programs/school-of-engineering/computer-science"
+  },
+  {
+    "school": "香港科技大学（广州）",
+    "map": "https://itdid.hkust-gz.edu.cn/uploadfile/2024/05/15/10-53-05/HKUST%28GZ%29%20%E2%80%9C%E7%A7%91%E5%A4%A7Go%E2%80%9D%20Mini%20Program%20Usage%20Guidelines_V1.0.pdf#page=21",
+    "course": "https://www.hkust-gz.edu.cn/zh/academics/hubs-and-thrust-areas/systems-hub/intelligent-transportation/"
+  },
+  {
+    "school": "香港理工大学",
+    "map": "https://www.polyu.edu.hk/cdo/docdrive/Useful%20Information/CampusMap.pdf#page=1",
+    "course": "https://www.polyu.edu.hk/study/ug/jee/2027/js3569"
+  },
+  {
+    "school": "西交利物浦大学",
+    "map": "https://www.xjtlu.edu.cn/wp-content/uploads/2022/10/campus_map.pdf#page=1",
+    "course": "https://www.xjtlu.edu.cn/zh/study/undergraduate/architecture"
+  },
+  {
+    "school": "宁波诺丁汉大学",
+    "map": "https://www.nottingham.edu.cn/en/estates/documents/20230630-campus-map.pdf#page=1",
+    "course": "https://www.nottingham.edu.cn/cn/science-engineering/department/abe/home.aspx"
+  },
+  {
+    "school": "西湖大学",
+    "map": "https://rcif.westlake.edu.cn/xwdt/xwdt_2165/202208/P020230609507001132111.pdf#page=68",
+    "course": "https://engineering.westlake.edu.cn/NewsEvents/LatestNews/202403/t20240327_38164.shtml"
+  },
+  {
+    "school": "复旦大学",
+    "map": "https://jijian.fudan.edu.cn/c9/cd/c43607a641485/page.htm",
+    "course": "https://xwxy.fudan.edu.cn/d1/c5/c41258a512453/page.htm"
+  },
+  {
+    "school": "西安交通大学",
+    "map": "https://vi.xjtu.edu.cn/info/1015/1011.htm",
+    "course": "https://epe.xjtu.edu.cn/xygk/ysyg.htm"
+  },
+  {
+    "school": "中南大学",
+    "map": "https://hsjxd.csu.edu.cn/index.htm",
+    "course": "https://mpb.csu.edu.cn/__local/4/BD/9D/26F5D32B1429036C06A85E6724E_7B00F5F4_44027.pdf#page=1"
+  },
+  {
+    "school": "哈尔滨工业大学",
+    "map": "https://map.hit.edu.cn/m/",
+    "course": "https://sa.hit.edu.cn/21452/list.htm"
+  },
+  {
+    "school": "北京航空航天大学",
+    "map": "https://iiif.buaa.edu.cn/__local/9/51/45/02938A3C2670CA4B0158AA7BFF3_7052FB1F_992DF.pdf#page=15",
+    "course": "https://transportation.buaa.edu.cn/xygk/xyjj.htm"
+  },
+  {
+    "school": "西北工业大学",
+    "map": "https://www.nwpu.edu.cn/info/1047/1051.htm",
+    "course": "https://npuinternationalcollege.nwpu.edu.cn/info/1093/12208.htm"
+  },
+  {
+    "school": "北京理工大学",
+    "map": "https://liangxiang.bit.edu.cn/cyfw/xydt/b170037.htm",
+    "course": "https://opt.bit.edu.cn/xygk/xyjs/index.htm"
+  },
+  {
+    "school": "国防科技大学",
+    "map": "https://www.nudt.edu.cn/bkzs/rddt/xydt/7a9b0200625a4b1f8a3a9f00fe5af2c7.htm",
+    "course": "https://www.nudt.edu.cn/bkzs/xxgk/tzgg/989f1b7beacd4cdab2682545ad67a5cd.htm"
+  },
+  {
+    "school": "中国农业大学",
+    "map": "https://cohd.cau.edu.cn/module/download/downfile.jsp?classid=0&filename=1312051057442506272.pdf#page=1",
+    "course": "https://ghc.cau.edu.cn/module/download/downfile.jsp?classid=0&filename=56026cd2d58a43e5a28d591179b1e850.pdf#page=1"
+  },
+  {
+    "school": "西北农林科技大学",
+    "map": "https://xuegong.nwsuaf.edu.cn/glfw/xydt/index.htm",
+    "course": "https://nxy.nwsuaf.edu.cn/pub/nxy/xygk/index.htm"
+  },
+  {
+    "school": "中国科学技术大学",
+    "map": "https://indico.pnp.ustc.edu.cn/event/3091/attachments/6396/12868/%E7%A7%91%E5%A4%A7%E4%B8%9C%E5%8C%BA%E6%A0%A1%E5%9B%AD%E5%9C%B0%E5%9B%BE.pdf#page=1",
+    "course": "https://catalog.ustc.edu.cn/program/203"
+  },
+  {
+    "school": "华中科技大学",
+    "map": "https://adm.jlu.edu.cn/__local/B/33/1B/BC0F06D7D0AC2DF1D2AE9C0A4EB_AA7760D2_D714E.pdf?e=.pdf#page=7",
+    "course": "https://oei.hust.edu.cn/xygk.htm"
+  },
+  {
+    "school": "吉林大学",
+    "map": "https://map.jlu.edu.cn/",
+    "course": "https://geo.jlu.edu.cn/info/1602/10940.htm"
+  }
+]

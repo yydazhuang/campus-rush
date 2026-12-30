@@ -1,0 +1,9 @@
+node_modules/
+qa/
+view.png
+*.log
+*.zip
+.env
+.env.*
+.DS_Store
+Thumbs.db

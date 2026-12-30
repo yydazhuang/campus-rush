@@ -1,0 +1,81 @@
+/* Small, self-contained challenge boards inside the dialogue overlay. */
+.sgm-shell{
+  --sgm-sun:#ffd366;--sgm-mint:#68e5c1;--sgm-ink:#132d41;--sgm-edge:#425f71;
+  width:100%;min-width:0;padding:12px;border-radius:16px;color:#ebf7ff;border:1px solid #416072;
+  background:linear-gradient(145deg,#162f44,#0e2135);font:500 14px/1.45 "Microsoft YaHei UI","Microsoft YaHei",sans-serif;
+  display:grid;gap:8px;grid-template-columns:minmax(0,1fr);box-sizing:border-box
+}
+.sgm-shell *{box-sizing:border-box}
+.sgm-shell:focus-visible,.sgm-shell button:focus-visible{outline:2px solid #ffdc75;outline-offset:2px}
+.sgm-head,.sgm-tools,.sgm-lenses,.sgm-camera-heading,.sgm-palette>div,.sgm-loom-bar{display:flex;align-items:center;gap:6px}
+.sgm-shell .sgm-head{position:static;line-height:1.4;flex-wrap:wrap;gap:4px 8px;text-align:left}
+.sgm-head strong{font-size:16px;color:var(--sgm-sun);font-weight:850}
+.sgm-head span{font-size:12px;color:#e7eef6;overflow-wrap:anywhere}
+.sgm-head b{margin-left:auto;font-size:12px;font-variant-numeric:tabular-nums;color:var(--sgm-mint);background:#173f45;padding:3px 8px;border-radius:8px;white-space:nowrap}
+.sgm-shell .sgm-rule,.sgm-shell .sgm-balance-label{font-size:13px;color:#c5dbe8;margin:0;line-height:1.5}
+.sgm-shell .sgm-rule{text-align:left}
+.sgm-shell .sgm-stage{display:grid;gap:8px;grid-template-columns:minmax(0,1fr);justify-items:center;min-width:0}
+.sgm-shell .sgm-btn,.sgm-shell .sgm-photo{border-radius:10px;min-height:39px;padding:6px;
+  background:#26445b;color:#eff9ff;display:flex;align-items:center;justify-content:center;font:inherit;font-size:13px;
+  font-weight:750;border:1px solid var(--sgm-edge);gap:4px;cursor:pointer;touch-action:manipulation}
+.sgm-shell .sgm-btn:not(:disabled):hover{filter:brightness(1.2);border-color:var(--sgm-mint)}
+.sgm-shell .sgm-btn:disabled{opacity:.48;cursor:default}
+.sgm-shell .sgm-btn.sgm-help,.sgm-shell .sgm-btn.sgm-selected,.sgm-shell .sgm-btn.sgm-snap{background:var(--sgm-mint);color:var(--sgm-ink);border-color:transparent}
+.sgm-shell .sgm-tools{display:flex;gap:7px}
+.sgm-shell .sgm-tools[hidden]{display:none}
+.sgm-tools .sgm-btn,.sgm-lenses .sgm-btn{flex:1;white-space:nowrap}
+.sgm-shell .sgm-feedback{font-size:12px;line-height:1.5;text-align:center;color:var(--sgm-sun);min-height:18px}
+.sgm-stage .sgm-grid{width:min(100%,260px);aspect-ratio:1;display:grid;grid-template-columns:repeat(var(--sgm-n),minmax(0,1fr));grid-template-rows:repeat(var(--sgm-n),minmax(0,1fr));overflow:hidden;position:relative;background:#0d2638;border-radius:12px}
+.sgm-grid .sgm-cell,.sgm-shell .sgm-grid button.sgm-cell{
+  padding:0;display:grid;place-items:center;width:100%;height:100%;min-width:0;min-height:0;
+  border:1.5px solid #0d2435;border-radius:8px;background:#254257;position:relative;isolation:isolate
+}
+.sgm-grid .sgm-cell>svg{width:100%;height:100%;pointer-events:none}
+.sgm-grid .sgm-overlay{position:absolute;inset:0;pointer-events:none;z-index:1}
+.sgm-grid .sgm-overlay svg{width:100%;height:100%;display:block}
+.sgm-shell .sgm-cell.sgm-shadow{background:#162e41}
+.sgm-shell .sgm-cell.sgm-done{background:var(--sgm-mint)}
+.sgm-shell .sgm-cell.sgm-dock{background:#64542f}
+.sgm-shell .sgm-grid .sgm-cell.sgm-current{background:#205158}
+.sgm-shell .sgm-grid .sgm-cell.sgm-near{background:#2e5262;box-shadow:inset 0 0 0 1px #6be6c090}
+.sgm-stage .sgm-grid.sgm-wire .sgm-cell{border-radius:0;border:none;box-shadow:inset 0 0 0 1px #0d2638}
+.sgm-stage .sgm-grid.sgm-light{width:min(100%,229px)}
+.sgm-stage .sgm-grid.sgm-light .sgm-lit{background:#544730}
+.sgm-grid .sgm-cell:focus-visible{outline-offset:-3px}
+.sgm-shell .sgm-grid button.sgm-cell.sgm-recommend,.sgm-shell button.sgm-recommend{
+  box-shadow:inset 0 0 0 3px #ffda5d,inset 0 0 0 5px #714b16;z-index:2
+}
+.sgm-shell .sgm-complete{padding:40px 5px;font-size:18px;color:var(--sgm-sun);font-weight:bold}
+.sgm-shell .sgm-loom-bar{width:min(100%,300px);justify-content:space-between;gap:6px}
+.sgm-shell .sgm-loom-bar>div:first-child{width:25%;min-width:53px;max-width:71px}
+.sgm-loom-bar svg{width:100%}
+.sgm-palette{flex:1}
+.sgm-palette b{display:block;font-size:12px;margin-bottom:4px}
+.sgm-shell .sgm-palette .sgm-btn{flex:1;display:flex;font-size:11px;min-height:38px;padding:3px 1px;flex-direction:column;gap:1px}
+.sgm-palette i{display:block;width:22px;height:9px;border-radius:3px;box-shadow:0 0 0 1px #10223780}
+.sgm-shell .sgm-grid.sgm-loom{width:min(100%,218px);touch-action:none}
+.sgm-shell .sgm-grid.sgm-loom button.sgm-cell{touch-action:none;border-radius:5px;cursor:crosshair;background:repeating-linear-gradient(45deg,#294256 0px 2px,#2e495e 2px 4px)}
+.sgm-shell .sgm-camera-heading{width:100%;justify-content:space-between;color:var(--sgm-mint)}
+.sgm-camera-heading span{font-size:12px;color:#f9dc90}
+.sgm-shell button.sgm-photo{position:relative;width:100%;aspect-ratio:5/3;max-width:372px;display:block;padding:0;border:0;touch-action:none;overflow:hidden;cursor:crosshair;scale:1}
+.sgm-photo svg{display:block;width:100%;height:100%;pointer-events:none}
+.sgm-photo i{position:absolute;width:27px;height:27px;border-radius:100%;border:3px solid var(--sgm-sun);outline:2px solid #283952;transform:translate(-50%,-50%);pointer-events:none}
+.sgm-lenses{width:100%}
+.sgm-shell .sgm-lenses button{font-size:13px;min-width:0}
+.sgm-shell .sgm-lenses .sgm-snap{flex:1.6;background:var(--sgm-sun)}
+.sgm-snap svg{width:22px;height:22px}
+.sgm-shell .sgm-balances{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;width:min(100%,300px)}
+.sgm-shell .sgm-balances .sgm-btn{flex-direction:column;gap:2px;font-size:14px}
+.sgm-balances svg{width:100%;max-width:76px}
+.sgm-balances span{font-size:17px;font-weight:900;font-variant-numeric:tabular-nums}
+.sgm-balances small{font-size:13px;opacity:.85}
+@media(max-width:420px),(max-height:650px){
+ .sgm-shell{padding:9px;gap:6px}
+ .sgm-head strong{font-size:14px}
+ .sgm-stage .sgm-grid{max-width:231px}
+ .sgm-shell .sgm-head{gap:5px}
+ .sgm-shell .sgm-tools{gap:5px}
+ .sgm-tools .sgm-btn{font-size:12px;min-height:40px;padding:5px 2px}
+ .sgm-shell .sgm-rule{font-size:12px}
+ .sgm-shell .sgm-lenses .sgm-btn{padding:4px}
+}

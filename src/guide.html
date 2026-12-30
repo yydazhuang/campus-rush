@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Campus guide · EarthOline</title>
+<style>/* GUIDE_STYLE */</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+ <defs>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+  <symbol id="magnify" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.75"/><path d="m15 15 6 6"/></symbol>
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.6" ry="9.5"/><path d="M3 9h18M3 15h18"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M19 10q0 4-7 11-7-7-7-11a7 7 0 0 1 14 0z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+  <symbol id="plan" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+  <symbol id="group" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2M16 4a4 4 0 0 1 0 8m2 3q4 1 4 6"/></symbol>
+ </defs>
+</svg>
+<header>
+ <div class="bar">
+  <a class="brand" href="./index.html" aria-label="Campus Rush home">CAMPUS <i>RUSH</i></a>
+  <span class="tagline">EarthOline · Campus guide</span>
+  <a class="game" href="./index.html">Play game <svg class="ic"><use href="#arrow"/></svg></a>
+ </div>
+</header>
+<main>
+ <aside>
+  <button id="toggle" aria-controls="picker" aria-expanded="false"><svg class="ic"><use href="#globe"/></svg><span>Find a campus</span><b>＋</b></button>
+  <div id="picker">
+   <div class="row"><h2>Campuses</h2><span id="count"></span></div>
+   <label class="search"><svg class="ic"><use href="#magnify"/></svg><input type="search" id="search" autocomplete="off" placeholder="Hall, major or landmark" aria-label="Find a campus by hall, major or landmark"></label>
+   <div id="list"></div>
+  </div>
+ </aside>
+ <article>
+  <section class="hero">
+   <div id="art" aria-hidden="true"></div>
+   <div class="heroCopy">
+    <div class="eyebrow"><span id="number"></span><span id="region"></span></div>
+    <h1 id="title"></h1>
+    <p id="subject"></p>
+    <a id="visit" class="primary">Visit campus <svg class="ic"><use href="#arrow"/></svg></a>
+   </div>
+  </section>
+  <nav aria-label="Campus guide sections">
+   <button data-tab="map"><svg class="ic"><use href="#pin"/></svg>Campus map</button>
+   <button data-tab="floor"><svg class="ic"><use href="#plan"/></svg>Floor plans</button>
+   <button data-tab="people"><svg class="ic"><use href="#group"/></svg>Students</button>
+  </nav>
+  <section id="campusView">
+   <div class="workspace">
+    <div class="drawing">
+     <div class="drawHead"><h2 id="mapTitle"></h2><small id="mapNote"></small></div>
+     <div class="viewport" id="viewport">
+      <svg id="chart" xmlns="http://www.w3.org/2000/svg" role="img"></svg>
+      <div class="zoom"><button data-zoom="1" aria-label="Zoom in">+</button><button data-zoom="-1" aria-label="Zoom out">−</button><button data-zoom="0" aria-label="Fit drawing">Fit</button></div>
+     </div>
+     <div id="legend"></div>
+    </div>
+    <div class="browse" id="places">
+     <div class="row"><h2>Buildings</h2><span id="buildingCount"></span></div>
+     <label class="search"><svg class="ic"><use href="#magnify"/></svg><input type="search" id="placeSearch" placeholder="Search buildings" autocomplete="off" aria-label="Search buildings"></label>
+     <div id="placeList"></div>
+    </div>
+    <div class="browse" id="rooms" hidden>
+     <label class="select">Building<select id="building" aria-label="Choose a building"></select></label>
+     <div id="floors" role="group" aria-label="Floor"></div>
+     <label class="search"><svg class="ic"><use href="#magnify"/></svg><input type="search" id="roomSearch" autocomplete="off" placeholder="Room number or use" aria-label="Find a room across all floors"></label>
+     <div id="roomList"></div>
+     <div class="destination">
+      <div id="destination"></div>
+      <a id="go" class="primary"></a>
+      <small>Opens this floor in the game. Press <kbd>R</kbd> to walk to the room.</small>
+     </div>
+    </div>
+   </div>
+  </section>
+  <section id="directory" hidden>
+   <div class="row"><h2 id="studentCount"></h2>
+    <label class="search"><svg class="ic"><use href="#magnify"/></svg><input type="search" id="peopleSearch" placeholder="Name, club or dorm" autocomplete="off" aria-label="Search people on this campus"></label></div>
+   <div id="people"></div>
+  </section>
+  <section class="extras">
+   <h2>Campus life</h2>
+   <div id="links"></div>
+   <p id="note"></p>
+  </section>
+  <footer>
+   <div id="stats"></div>
+   <p>These are playable game layouts, not real-world directions. Routes, buildings and room assignments are fictional or adapted for play.</p>
+   <div id="sources"></div>
+   <p>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap contributors</a> via OpenMapTiles and OpenFreeMap. Source links require a connection.</p>
+  </footer>
+ </article>
+</main>
+<script type="application/json" id="data">/* GUIDE_DATA */</script>
+<script>/* GUIDE_JS */</script>
+</body>
+</html>

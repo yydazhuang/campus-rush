@@ -1,0 +1,532 @@
+[
+ {
+  "school": "五道口楼",
+  "levels": 1526,
+  "doors": 508,
+  "bedrooms": 7124,
+  "classrooms": 8965,
+  "rooms": 24174,
+  "stairs": 1018,
+  "layouts": 1519
+ },
+ {
+  "school": "五山理工楼",
+  "levels": 619,
+  "doors": 212,
+  "bedrooms": 5172,
+  "classrooms": 3548,
+  "rooms": 11663,
+  "stairs": 407,
+  "layouts": 617
+ },
+ {
+  "school": "第一施工楼",
+  "levels": 394,
+  "doors": 123,
+  "bedrooms": 1026,
+  "classrooms": 3253,
+  "rooms": 5984,
+  "stairs": 271,
+  "layouts": 387
+ },
+ {
+  "school": "七里台楼",
+  "levels": 487,
+  "doors": 163,
+  "bedrooms": 3604,
+  "classrooms": 1810,
+  "rooms": 7235,
+  "stairs": 324,
+  "layouts": 487
+ },
+ {
+  "school": "积水潭楼",
+  "levels": 424,
+  "doors": 120,
+  "bedrooms": 1558,
+  "classrooms": 2878,
+  "rooms": 6313,
+  "stairs": 304,
+  "layouts": 424
+ },
+ {
+  "school": "坑U楼",
+  "levels": 112,
+  "doors": 27,
+  "bedrooms": 542,
+  "classrooms": 609,
+  "rooms": 1803,
+  "stairs": 85,
+  "layouts": 101
+ },
+ {
+  "school": "小鹿楼",
+  "levels": 389,
+  "doors": 102,
+  "bedrooms": 2241,
+  "classrooms": 2705,
+  "rooms": 6730,
+  "stairs": 287,
+  "layouts": 388
+ },
+ {
+  "school": "老和山楼",
+  "levels": 48,
+  "doors": 20,
+  "bedrooms": 90,
+  "classrooms": 101,
+  "rooms": 289,
+  "stairs": 28,
+  "layouts": 48
+ },
+ {
+  "school": "南湖职校楼",
+  "levels": 225,
+  "doors": 76,
+  "bedrooms": 2682,
+  "classrooms": 1983,
+  "rooms": 6032,
+  "stairs": 149,
+  "layouts": 225
+ },
+ {
+  "school": "中关村文理楼",
+  "levels": 671,
+  "doors": 235,
+  "bedrooms": 1622,
+  "classrooms": 4079,
+  "rooms": 8806,
+  "stairs": 436,
+  "layouts": 664
+ },
+ {
+  "school": "八里台楼",
+  "levels": 312,
+  "doors": 104,
+  "bedrooms": 2576,
+  "classrooms": 2227,
+  "rooms": 6529,
+  "stairs": 208,
+  "layouts": 312
+ },
+ {
+  "school": "马料水楼",
+  "levels": 411,
+  "doors": 131,
+  "bedrooms": 1951,
+  "classrooms": 2282,
+  "rooms": 6240,
+  "stairs": 280,
+  "layouts": 411
+ },
+ {
+  "school": "昆杜楼",
+  "levels": 86,
+  "doors": 31,
+  "bedrooms": 333,
+  "classrooms": 713,
+  "rooms": 1575,
+  "stairs": 55,
+  "layouts": 83
+ },
+ {
+  "school": "虹梅楼",
+  "levels": 655,
+  "doors": 214,
+  "bedrooms": 1729,
+  "classrooms": 2610,
+  "rooms": 6407,
+  "stairs": 441,
+  "layouts": 652
+ },
+ {
+  "school": "虾米楼",
+  "levels": 542,
+  "doors": 176,
+  "bedrooms": 936,
+  "classrooms": 2300,
+  "rooms": 5026,
+  "stairs": 366,
+  "layouts": 537
+ },
+ {
+  "school": "珞珈山楼",
+  "levels": 1869,
+  "doors": 603,
+  "bedrooms": 9858,
+  "classrooms": 7551,
+  "rooms": 26462,
+  "stairs": 1266,
+  "layouts": 1863
+ },
+ {
+  "school": "岳麓书院楼",
+  "levels": 855,
+  "doors": 280,
+  "bedrooms": 4296,
+  "classrooms": 2919,
+  "rooms": 10311,
+  "stairs": 575,
+  "layouts": 841
+ },
+ {
+  "school": "九乡河楼",
+  "levels": 414,
+  "doors": 116,
+  "bedrooms": 2208,
+  "classrooms": 1648,
+  "rooms": 5153,
+  "stairs": 298,
+  "layouts": 411
+ },
+ {
+  "school": "九龙湖楼",
+  "levels": 165,
+  "doors": 49,
+  "bedrooms": 1127,
+  "classrooms": 1105,
+  "rooms": 2869,
+  "stairs": 116,
+  "layouts": 161
+ },
+ {
+  "school": "清水河楼",
+  "levels": 401,
+  "doors": 136,
+  "bedrooms": 1937,
+  "classrooms": 3736,
+  "rooms": 8239,
+  "stairs": 265,
+  "layouts": 400
+ },
+ {
+  "school": "东陆楼",
+  "levels": 91,
+  "doors": 29,
+  "bedrooms": 236,
+  "classrooms": 610,
+  "rooms": 1201,
+  "stairs": 62,
+  "layouts": 90
+ },
+ {
+  "school": "沙袋楼",
+  "levels": 84,
+  "doors": 29,
+  "bedrooms": 572,
+  "classrooms": 293,
+  "rooms": 1242,
+  "stairs": 55,
+  "layouts": 84
+ },
+ {
+  "school": "苏大强楼",
+  "levels": 448,
+  "doors": 151,
+  "bedrooms": 590,
+  "classrooms": 2861,
+  "rooms": 5316,
+  "stairs": 297,
+  "layouts": 446
+ },
+ {
+  "school": "魏公村楼",
+  "levels": 112,
+  "doors": 32,
+  "bedrooms": 813,
+  "classrooms": 717,
+  "rooms": 2051,
+  "stairs": 80,
+  "layouts": 112
+ },
+ {
+  "school": "龙岗薯塔楼",
+  "levels": 256,
+  "doors": 56,
+  "bedrooms": 2507,
+  "classrooms": 1901,
+  "rooms": 5788,
+  "stairs": 200,
+  "layouts": 240
+ },
+ {
+  "school": "双鸭山楼",
+  "levels": 863,
+  "doors": 278,
+  "bedrooms": 1814,
+  "classrooms": 4276,
+  "rooms": 9389,
+  "stairs": 585,
+  "layouts": 858
+ },
+ {
+  "school": "虫鸣楼",
+  "levels": 180,
+  "doors": 60,
+  "bedrooms": 1321,
+  "classrooms": 2896,
+  "rooms": 5617,
+  "stairs": 120,
+  "layouts": 180
+ },
+ {
+  "school": "每羊楼",
+  "levels": 229,
+  "doors": 68,
+  "bedrooms": 407,
+  "classrooms": 1039,
+  "rooms": 2173,
+  "stairs": 161,
+  "layouts": 223
+ },
+ {
+  "school": "磨子桥楼",
+  "levels": 381,
+  "doors": 108,
+  "bedrooms": 655,
+  "classrooms": 1809,
+  "rooms": 3450,
+  "stairs": 273,
+  "layouts": 372
+ },
+ {
+  "school": "凌水沟楼",
+  "levels": 570,
+  "doors": 188,
+  "bedrooms": 3820,
+  "classrooms": 4010,
+  "rooms": 11113,
+  "stairs": 382,
+  "layouts": 566
+ },
+ {
+  "school": "夏官营楼",
+  "levels": 340,
+  "doors": 114,
+  "bedrooms": 1592,
+  "classrooms": 1254,
+  "rooms": 4562,
+  "stairs": 226,
+  "layouts": 340
+ },
+ {
+  "school": "闵大荒楼",
+  "levels": 198,
+  "doors": 59,
+  "bedrooms": 930,
+  "classrooms": 1124,
+  "rooms": 3029,
+  "stairs": 139,
+  "layouts": 198
+ },
+ {
+  "school": "荔园楼",
+  "levels": 283,
+  "doors": 83,
+  "bedrooms": 2794,
+  "classrooms": 1883,
+  "rooms": 5840,
+  "stairs": 200,
+  "layouts": 279
+ },
+ {
+  "school": "张江楼",
+  "levels": 163,
+  "doors": 50,
+  "bedrooms": 1214,
+  "classrooms": 1634,
+  "rooms": 4071,
+  "stairs": 113,
+  "layouts": 161
+ },
+ {
+  "school": "减压楼",
+  "levels": 184,
+  "doors": 51,
+  "bedrooms": 2090,
+  "classrooms": 643,
+  "rooms": 3497,
+  "stairs": 133,
+  "layouts": 180
+ },
+ {
+  "school": "红鸟楼",
+  "levels": 126,
+  "doors": 33,
+  "bedrooms": 2123,
+  "classrooms": 628,
+  "rooms": 3579,
+  "stairs": 93,
+  "layouts": 126
+ },
+ {
+  "school": "红磡楼",
+  "levels": 57,
+  "doors": 12,
+  "bedrooms": 208,
+  "classrooms": 351,
+  "rooms": 964,
+  "stairs": 45,
+  "layouts": 54
+ },
+ {
+  "school": "犀利楼",
+  "levels": 80,
+  "doors": 20,
+  "bedrooms": 613,
+  "classrooms": 1036,
+  "rooms": 2469,
+  "stairs": 60,
+  "layouts": 72
+ },
+ {
+  "school": "诺丁鸭楼",
+  "levels": 111,
+  "doors": 33,
+  "bedrooms": 448,
+  "classrooms": 787,
+  "rooms": 1860,
+  "stairs": 78,
+  "layouts": 109
+ },
+ {
+  "school": "云谷魔法楼",
+  "levels": 257,
+  "doors": 81,
+  "bedrooms": 1514,
+  "classrooms": 1750,
+  "rooms": 4276,
+  "stairs": 176,
+  "layouts": 255
+ },
+ {
+  "school": "五角场楼",
+  "levels": 369,
+  "doors": 122,
+  "bedrooms": 1734,
+  "classrooms": 1821,
+  "rooms": 5193,
+  "stairs": 247,
+  "layouts": 367
+ },
+ {
+  "school": "沙坡村楼",
+  "levels": 385,
+  "doors": 108,
+  "bedrooms": 2810,
+  "classrooms": 3894,
+  "rooms": 8976,
+  "stairs": 277,
+  "layouts": 383
+ },
+ {
+  "school": "左家垅楼",
+  "levels": 89,
+  "doors": 29,
+  "bedrooms": 788,
+  "classrooms": 1799,
+  "rooms": 3837,
+  "stairs": 60,
+  "layouts": 89
+ },
+ {
+  "school": "圣马家沟楼",
+  "levels": 218,
+  "doors": 69,
+  "bedrooms": 1199,
+  "classrooms": 2515,
+  "rooms": 5216,
+  "stairs": 149,
+  "layouts": 218
+ },
+ {
+  "school": "小飞机楼",
+  "levels": 439,
+  "doors": 132,
+  "bedrooms": 1937,
+  "classrooms": 3456,
+  "rooms": 7739,
+  "stairs": 307,
+  "layouts": 438
+ },
+ {
+  "school": "西瓜楼",
+  "levels": 139,
+  "doors": 46,
+  "bedrooms": 2333,
+  "classrooms": 2341,
+  "rooms": 6272,
+  "stairs": 93,
+  "layouts": 139
+ },
+ {
+  "school": "良乡楼",
+  "levels": 196,
+  "doors": 61,
+  "bedrooms": 1219,
+  "classrooms": 1827,
+  "rooms": 4365,
+  "stairs": 135,
+  "layouts": 192
+ },
+ {
+  "school": "四方坪楼",
+  "levels": 74,
+  "doors": 25,
+  "bedrooms": 260,
+  "classrooms": 247,
+  "rooms": 739,
+  "stairs": 49,
+  "layouts": 74
+ },
+ {
+  "school": "海淀农场楼",
+  "levels": 186,
+  "doors": 53,
+  "bedrooms": 641,
+  "classrooms": 1609,
+  "rooms": 3367,
+  "stairs": 133,
+  "layouts": 186
+ },
+ {
+  "school": "阔气楼",
+  "levels": 215,
+  "doors": 70,
+  "bedrooms": 580,
+  "classrooms": 2313,
+  "rooms": 4170,
+  "stairs": 145,
+  "layouts": 215
+ },
+ {
+  "school": "南七楼",
+  "levels": 440,
+  "doors": 126,
+  "bedrooms": 1323,
+  "classrooms": 2694,
+  "rooms": 5588,
+  "stairs": 314,
+  "layouts": 438
+ },
+ {
+  "school": "森林1037楼",
+  "levels": 1658,
+  "doors": 553,
+  "bedrooms": 2458,
+  "classrooms": 8485,
+  "rooms": 19928,
+  "stairs": 1105,
+  "layouts": 1657
+ },
+ {
+  "school": "长春环城楼",
+  "levels": 135,
+  "doors": 42,
+  "bedrooms": 411,
+  "classrooms": 923,
+  "rooms": 1831,
+  "stairs": 93,
+  "layouts": 133
+ }
+]

@@ -1,0 +1,165 @@
+// Social simulation end-to-end. Use a private browser profile for every case.
+const {chromium}=require('playwright-core')
+const {pathToFileURL}=require('node:url'),{resolve}=require('node:path')
+const assert=require('node:assert/strict')
+const {execFileSync}=require('node:child_process')
+execFileSync(process.execPath,['build.cjs'],{env:{...process.env,PROFILE:'1'}})
+const url=pathToFileURL(resolve('qa/measure.html')).href
+;(async()=>{
+ const {fresh}=await import('./src/save.js')
+ const {befriend,historyOf,adjust}=await import('./src/social-model.js')
+ const b=await chromium.launch({channel:'chrome',headless:true,args:['--enable-unsafe-swiftshader']})
+ const errors=[],large={width:1440,height:900},mobile={width:390,height:844}
+ let p
+ const start=async(hash='',state=null)=>{
+   if(p)await p.close()
+   p=await b.newPage({viewport:large})
+   p.setDefaultTimeout(32000)
+   p.on('pageerror',e=>{if(!errors.length)console.log(e.stack);errors.push(e.message)})
+   if(state)await p.addInitScript(s=>{if(!localStorage.getItem('ncu-campus-rush-v1'))localStorage.setItem('ncu-campus-rush-v1',JSON.stringify(s))},state)
+   await p.goto(url+hash,{timeout:46000})
+   await p.waitForFunction(()=>!!window.qaLife&&!document.getElementById('splash'))
+ }
+ const click=k=>p.locator('[data-do="'+k+'"]:visible').last().click()
+ const first=sel=>p.locator(sel).first().click()
+ const snap=async name=>{await p.waitForTimeout(470);await p.screenshot({path:'qa/circle-'+name+'.png'})}
+ const key=async k=>{await p.keyboard.press(k);await p.waitForTimeout(220)}
+ const wait=ms=>p.waitForTimeout(ms||260)
+ const time=async n=>{await p.evaluate(v=>{qaTime(v);qaFreeze(true)},n);await wait(320)}
+ const peek=()=>p.evaluate(()=>qaLife())
+ const save=()=>p.evaluate(()=>JSON.parse(localStorage.getItem('ncu-campus-rush-v1')))
+ const panel=()=>p.locator('#panel').innerText()
+ const fits=async()=>assert(await p.evaluate(()=>{const q=document.querySelector('#panel');return q.scrollWidth<=q.clientWidth+1}))
+ const soon=async timeAt=>{await time(timeAt);await p.waitForSelector('#incomingCard:visible',{timeout:6000});await key('i')}
+ async function plan(kind){
+   await click('socGather:'+kind);await click('socGatherNow:'+kind)
+   await key('q');await click('socRoute')
+   await p.waitForFunction(()=>document.querySelector('#crewHud').innerText.includes('Arrived')&&!qaWalk().auto,null,{timeout:80000})
+   await key('e');await p.waitForSelector('.socScene')
+ }
+ try{
+   if(!process.env.TEAM_ONLY&&!process.env.LOVE_ONLY){
+    await start()
+    await time(504)
+    await p.waitForSelector('#incomingCard:visible')
+    await snap('hello')
+    await key('i')
+    await snap('message')
+    assert.match(await panel(),/chat/i)
+    await first('[data-do^="socLater:"]')
+    await p.reload();await p.waitForFunction(()=>!!window.qaLife)
+    await key('i');await first('[data-do^="socYes:"]')
+    await first('[data-do^="socAnswer:"]')
+    await first('[data-do^="socFriend:"]')
+    assert((await save()).contacts.length>0)
+    await key('Escape');await soon(580)
+    assert.match(await panel(),/attend|class/i)
+    await first('[data-do^="socNo:"]')
+    assert.equal((await save()).social.bookings.length,0)
+    await click('close');await soon(667)
+    assert.match(await panel(),/meal|eat/i)
+    await first('[data-do^="socYes:"]')
+    assert.equal((await save()).social.bookings[0].kind,'meal')
+    await click('socCalendar');await click('socNet')
+    await snap('graph')
+    await click('socScope:conflicts')
+    await first('.circleEvent')
+    await snap('conflict')
+    await first('[data-do^="socMediate:"]')
+    assert.match(await panel(),/ready to talk/i)
+    assert.equal(await p.locator('[data-do^="socMediate:"]').count(),0)
+    await snap('repair');await key('Escape')
+    await p.setViewportSize(mobile);await key('u');await click('socNet');await snap('mobile-net');await fits()
+    await key('Escape');await key('q');await snap('mobile-roster');await fits()
+    console.log('PASS proactive chat and meal, refuse classroom, pending reload, relationship graph and intervention on desktop and phone')
+   }
+   if(!process.env.MESSAGE_ONLY&&!process.env.LOVE_ONLY){
+    await start('#school-25')
+    await key('q')
+    for(const id of [8124,9480,9481])await click('socJoin:'+id)
+    await snap('roster')
+    await click('close')
+    await p.waitForFunction(()=>qaLife().positions.length===3)
+    await snap('walk')
+    const group=await peek()
+    assert.deepEqual(group.party,[9480,9481]);assert.equal(group.companion,8124)
+    assert(!group.students.some(q=>group.positions.some(m=>m.uid===q.uid)))
+    await p.reload();await p.waitForFunction(()=>qaLife().positions.length===3)
+    await key('q');await click('socGather:meal');await click('socGatherNow:meal')
+    await key('q');await click('socRoute')
+    await p.waitForFunction(()=>qaLife().ride,null,{timeout:55000})
+    const car=await peek()
+    assert.equal(car.positions.length,3)
+    assert(car.positions.every(m=>Math.abs(m.y-car.liftY)<.18))
+    await p.waitForFunction(()=>document.querySelector('#crewHud').innerText.includes('Arrived')&&!qaWalk().auto,null,{timeout:80000})
+    const before=await peek(),cash=(await save()).cash
+    await key('e');await p.waitForFunction(()=>qaLife().positions.every(m=>m.seated))
+    await snap('meal')
+    const eating=await peek()
+    assert.equal(eating.view,before.view)
+    assert.equal(new Set([...eating.positions,eating.hero].map(q=>q.x+'/'+q.z)).size,4)
+    assert.match(await panel(),/36/)
+    await p.setViewportSize(mobile);await snap('mobile-meal');await fits()
+    await p.setViewportSize(large)
+    await click('socDo:0');await snap('result')
+    const done=await save()
+    assert.equal(cash-done.cash,36)
+    assert.deepEqual(done.social.posts[0].ids,[8124,9480,9481,-1])
+    assert([8124,9480,9481].every(u=>done.social.friends[u].done.meal))
+    await click('socMode:mine');await snap('album')
+    await key('Escape');await key('q')
+    await plan('club');await snap('club')
+    await click('socPlay')
+    await p.evaluate(()=>{
+      for(let n=0;n<90&&document.querySelector('.sgm-shell');n++){
+        document.querySelector('.sgm-help').click()
+        const next=document.querySelector('.sgm-recommend')
+        if(!next)throw Error('hint missing')
+        next.click()
+      }
+    })
+    const club=await save()
+    assert([8124,9480,9481].every(u=>club.social.friends[u].done.club))
+    assert.equal(club.social.posts[0].ids.length,4)
+    await click('close');await key('q');await click('socRoster')
+    await click('socLead:9481');await click('socDrop:9480')
+    await click('close');await wait()
+    assert.equal((await peek()).companion,9481)
+    assert.deepEqual((await peek()).party,[8124])
+    console.log('PASS 4-person club and meal, distinct seats, shared lift, save, camera, mobile, payment, team leadership and departure')
+   }
+   if(!process.env.MESSAGE_ONLY&&!process.env.TEAM_ONLY){
+    const admirer=()=>{const s=fresh();s.minutes=896;befriend(s,0);adjust(s,0,64);historyOf(s,0).done={meal:1,class:1};return s}
+    await start('',admirer());await soon(905);await snap('confession')
+    assert.match(await panel(),/I like you too/i)
+    await first('[data-do^="socNo:"]')
+    const no=await save()
+    assert(no.contacts.includes(0));assert.equal(no.social.couple,null)
+    await start('',admirer());await soon(905);await first('[data-do^="socYes:"]')
+    assert.equal((await save()).social.couple,0)
+    const love=admirer();love.social.couple=0;love.social.since=1
+    await start('',love);await soon(905);await snap('date')
+    assert.match(await panel(),/date/i);await first('[data-do^="socYes:"]')
+    assert.equal((await save()).social.bookings[0].kind,'date')
+    console.log('PASS player can accept or decline a proposal and accept a date initiated by their partner')
+    await start('#pair-33100-33101')
+    await first('[data-do^="socEvening:"]')
+    await p.waitForSelector('#campusDialogue:visible')
+    const live=await peek()
+    const left=live.students.find(w=>w.uid===33100),right=live.students.find(w=>w.uid===33101)
+    assert(left?.visible&&right?.visible&&Math.hypot(left.x-right.x,left.z-right.z)<3)
+    assert.equal(left.title.includes(right.name),true)
+    await snap('evening')
+    console.log('PASS scheduled evening meeting between two classmates')
+   }
+   assert.deepEqual(errors,[])
+ }catch(e){
+   console.error(e)
+   if(p&&!p.isClosed()){
+     console.log((await p.locator('body').innerText()).slice(-590))
+     const q=await peek().catch(()=>null);if(q){delete q.students;console.log(q)}
+     await snap('error')
+   }
+   process.exitCode=1
+ }finally{await b.close()}
+})()

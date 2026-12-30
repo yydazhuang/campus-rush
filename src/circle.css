@@ -1,0 +1,97 @@
+/* Classmates, small groups, and campus conversations */
+#companyBar #incomingCard{padding:10px 12px;max-width:min(304px,30vw);gap:9px;border-color:#8bc4ffc9;background:linear-gradient(118deg,#18344cee,#152943f5);text-align:left}
+#companyBar #incomingCard.expanded{animation:comeSayHello .36s ease-out both}
+#companyBar #incomingCard.love{background:linear-gradient(125deg,#4c3048,#282338f5);border-color:#f6a5bb}
+#companyBar #incomingCard .sa-avatar{flex-shrink:0}
+#companyBar #incomingCard span{min-width:0;display:grid;gap:3px}
+#companyBar #incomingCard b{font-size:13px;color:#add7ff}
+#companyBar #incomingCard.love b{color:#ffbbcb}
+#companyBar #incomingCard small{color:#fff5db;max-width:100%;font-size:12px}
+#companyBar #incomingCard.expanded small{white-space:normal;font-weight:500;line-height:1.6;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical}
+#companyBar #incomingCard kbd{background:#add7ff}
+@keyframes comeSayHello{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+.letterTop,.teamInvite,.crewMember,.crewMember>button,.groupRoll,.circleEvent,.requestCard{display:flex;align-items:center;gap:10px;min-width:0;text-align:left}
+.letterTop .sa-avatar,.requestCard .sa-avatar,.teamInvite .sa-avatar,.crewMember .sa-avatar,.groupRoll .sa-avatar{width:44px;height:44px;border-radius:15px;flex:none}
+.letterTop .sa-avatar{width:60px;height:60px;border-radius:19px}
+.letterTop b{font-size:17px;color:#fff6e5}
+.letterTop small,.letterPlan small,.requestCard small,.teamInvite small,.crewMember small,.circleEvent small,.pairHistory small{display:block;color:#b2c7d8;font-size:12px;line-height:1.6;font-weight:500}
+.letterText,.letterPlan,.pairHistory,.crewMember,.teamInvite,.circleEvent,.requestCard{margin:0;padding:12px;border:1px solid #bde9ff25;border-radius:14px;background:#284259bb;color:#f3f8ff}
+.letterText{background:#fff4db;border-radius:2px 17px 17px 17px;color:#172a3d;font-weight:600;line-height:1.72;font-size:15px}
+.letterPlan{background:#102236;font-size:14px}
+.requestCard,.circleEvent,.teamInvite{width:100%;font-size:14px;line-height:1.5}
+.requestCard em,.circleEvent em,.circleLegend em,.teamInvite em{color:#79ecc7;font-style:normal;font-size:12px;font-weight:700;flex:none}
+.requestCard p,.circleEvent p,.pairHistory p{font-size:13px;line-height:1.65;margin:4px 0;color:#eef3fa}
+.requestCard.heart{background:#533144}
+.requestCard.heart em{color:#ffc3d1}
+.circleEvent:hover,.requestCard:hover,.crewMember:hover,.teamInvite:hover{border-color:#81efcc}
+.teamSlots,.pairHead{display:flex;align-items:center;gap:8px;justify-content:space-evenly;background:radial-gradient(ellipse at bottom,#274961,#0b1e2c);padding:15px 9px;border:1px solid #7aacc544;border-radius:16px}
+.teamSlots>div,.pairHead button,.pairHead>div{display:grid;gap:4px;text-align:center;justify-items:center;font-size:13px;align-items:center}
+.teamSlots .sa-avatar,.teamSlots i{width:clamp(46px,14vw,66px);height:clamp(46px,14vw,66px);border-radius:22px}
+.teamSlots i{display:grid;place-items:center;border:1.4px dashed #7299ac;font-style:normal;font-size:24px}
+.teamSlots .empty{color:#8eafc0}
+.teamSlots small{font-size:12px}
+.teamInvite,.crewMember{padding:8px 10px}
+.crewMember>button:first-child{flex:1;justify-content:flex-start;font-size:14px}
+.crewMember .socAction{width:auto;font-size:12px;min-height:29px;padding:7px 10px}
+.crewRoster,.teamCandidates{display:grid;gap:6px}
+.teamCandidates{max-height:36dvh;overflow-y:auto;scrollbar-width:thin;overscroll-behavior:contain;touch-action:pan-y}
+.teamInvite>span,.circleEvent>span{flex:1}
+.teamInvite b small{display:inline}
+.teamInvite em{max-width:33%;text-align:right}
+.teamHeads,.groupRoll{display:flex;align-items:center;gap:0}
+#crewHud .teamHeads .sa-avatar,.groupRoll .sa-avatar{width:32px;height:32px;border:1.6px solid #17394c;border-radius:50%;margin-left:-8px}
+#crewHud .teamHeads .sa-avatar:first-child,.groupRoll .sa-avatar:first-child{margin-left:0}
+.groupRoll b{font-size:13px;margin-left:9px}
+.circlePick{display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin;touch-action:pan-x;padding-bottom:3px}
+.circlePick .socAction{width:auto;flex-shrink:0;min-height:30px;font-size:13px;padding:6px 14px;border-radius:18px}
+.circleMap{isolation:isolate;position:relative;height:clamp(270px,42dvh,358px);background:radial-gradient(ellipse at center,#183a52 2%,#102c40 44%,#0b2131 87%);border:1px solid #86b4ce44;border-radius:18px;overflow:hidden}
+.circleMap:before{content:"";position:absolute;inset:13% 14%;border:1px dashed #95c3e433;border-radius:50%}
+.circleMap>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.circlePerson{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:translate(-50%,-50%);font-size:12px;font-weight:bold;white-space:nowrap;color:#fff;z-index:1;min-width:58px}
+.circlePerson .sa-avatar{display:block;width:clamp(40px,7dvh,56px);height:clamp(40px,7dvh,56px);background:#183246;border:2px solid var(--bond,#ffd169);border-radius:50%;box-shadow:0 0 0 3px #17283b,0 6px 14px #0005;transition:transform .2s}
+.circlePerson:hover .sa-avatar{transform:scale(1.09)}
+.circlePerson span{background:#142735f7;border-radius:7px;padding:2px 6px;margin-top:-2px;line-height:1.3}
+.circlePerson small{border-radius:6px;font-size:11px;color:var(--bond);background:#102737eb;padding:0 4px}
+.circlePerson.centre{left:50%;top:50%;color:#ffdb75;font-size:14px}
+.circlePerson.centre .sa-avatar{width:clamp(58px,10dvh,80px);height:clamp(58px,10dvh,80px);border-width:3px}
+.circleLegend{display:flex;gap:4px 12px;align-items:center;justify-content:center;flex-wrap:wrap}
+.circleLegend em{font-size:11px}
+.circleIcons{display:flex;align-items:center}
+.circleIcons .sa-avatar{width:40px;height:40px;border:2px solid #18334b;border-radius:50%}
+.circleIcons .sa-avatar+.sa-avatar{margin-left:-9px;margin-top:18px}
+.circleEvent p{font-size:12px;margin:2px 0 0}
+.pairHead button .sa-avatar{width:clamp(59px,17vw,80px);height:clamp(59px,17vw,80px);border:2px solid var(--bond);border-radius:50%}
+.pairHead>div{color:var(--bond);font-size:16px}
+.pairHead span{font-size:12px;color:#b8cddd}
+.pairHistory b{display:block;margin-top:5px;color:#fae4b9}
+.socialPanel .socTabs .socAction{padding:8px 0;font-size:13px;min-height:35px;white-space:nowrap}
+@media(max-width:890px),(max-height:620px){
+ #companyBar #incomingCard{max-width:213px;padding:7px;gap:6px}
+ #companyBar #incomingCard b{font-size:11px}
+ #companyBar #incomingCard small{font-size:11px}
+ #crewHud .teamHeads .sa-avatar{width:24px;height:24px}
+ .teamSlots .sa-avatar,.teamSlots i{border-radius:15px}
+}
+@media(max-width:540px){
+ #companyBar #incomingCard{max-width:135px}
+ #companyBar #incomingCard.expanded small{-webkit-line-clamp:2}
+ .circleIcons .sa-avatar{width:31px;height:31px}
+ .circleIcons .sa-avatar+.sa-avatar{margin-left:-13px}
+ .circleEvent{padding:8px;gap:6px}
+ .circleEvent em{font-size:10px;max-width:40px}
+ .socialPanel .socTabs .socAction{font-size:11px}
+ .crewMember small,.teamInvite small,.teamInvite em{font-size:11px}
+ .circleMap{height:310px}
+ .circleLegend{gap:3px 8px}
+ .teamSlots>div{font-size:12px}
+ #companyBar:has(#moment:not([hidden])) #incomingCard small{display:none}
+}
+@media(max-height:500px){
+ #companyBar:has(#crewHud:not([hidden])) #incomingCard small{display:none}
+ #companyBar #incomingCard{padding:6px}
+ .circleMap{height:275px}
+}
+@media(prefers-reduced-motion:reduce){#companyBar #incomingCard.expanded{animation:none}}
+@media(min-width:751px){
+ #ui:has(#campusDialogue:not([hidden])) #notice.show{top:calc(7% + 112px)}
+}
